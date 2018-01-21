@@ -1,4 +1,3 @@
-# Installation
 > Please note that as of January 2018 you can only install this package manually - the packaged Chrome extension will be uploaded to the Web Store soon.
 
 ## Manual Installation
