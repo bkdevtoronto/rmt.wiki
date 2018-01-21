@@ -1,1 +1,2 @@
-Welcome to the rmt wiki!
+# Getting Started
+Welcome to the _rMT_ Chrome extension documentation. In this documentation, we will cover installation, applying initial settings, sending this data to reddit, managing/creating templates and a full list of available macros.
