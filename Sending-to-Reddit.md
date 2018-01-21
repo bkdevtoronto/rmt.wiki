@@ -1,0 +1,3 @@
+Currently, the method by which the extension works is to **speed up** (not automate) the process of updating match threads. As such, the tool searches for macros placed within the body of your post and replaces it with relevant text formatted with reddit markdown.
+
+> As this tool is in beta, there are no safeguards against when and where on reddit you can use the Save & Update Post button. Therefore, it is recommend you only use the tool when the current tab is on a post you have already posted that you wish to update.
