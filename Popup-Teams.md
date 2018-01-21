@@ -12,6 +12,8 @@ The "Teams" tab you with the tools to set lineups/benches for home and away team
 
 ![](https://i.imgur.com/nFCcVNm.png)
 
+***
+
 ## Adding/Changing Icons
 
 Pressing the plus symbol to the left of any player field will bring up the icon edit modal. From here you can add a new icon and remove existing ones.
