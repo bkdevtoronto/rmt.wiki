@@ -1,4 +1,4 @@
-##Contents
+## Contents
 
 * [Getting Started](https://github.com/benkahandevelopment/rmt/wiki)
     * [Installation](https://github.com/benkahandevelopment/rmt/wiki/Installation)
