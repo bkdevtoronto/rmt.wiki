@@ -12,3 +12,8 @@
         * [Existing Post](https://github.com/benkahandevelopment/rmt/wiki/Existing-Post)
 * Templates
 * Macro Appendix
+
+# Resources
+
+* [Official Documentation](https://benkahandevelopment.github.io/rmt/)
+* [/u/magicwings on reddit](https://reddit.com/u/magicwings)
