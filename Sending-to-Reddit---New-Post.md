@@ -1,0 +1,2 @@
+1. Visit the subreddit in which you want your post to be, and create a new text post. Set the Title to something relevant (e.g. *Match Thread: Spurs vs Arsenal, Apr 30th 2017*)
+2. In the body of your post, you can copy and paste a premade template or create your own post using the available macros
